@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  button,
+  input,
+  select,
+  textarea {
+    font-family: "Inter", ui-sans-serif, system-ui, sans-serif;
+  }
+
+  html {
+    overflow-x: hidden;
+  }
+}
